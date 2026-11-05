@@ -85,14 +85,23 @@ This integration was created with significant collaboration, testing, and debugg
 
 ## 🛠 Installation
 
-### Method 1: HACS (Recommended)
+### Method 1: Marketplace (Home Assistant 2026.11 and newer, recommended)
+
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=DonTranQuiL&repository=HA-Weerplaza&category=integration)
+
+1. In Home Assistant, go to **Settings > Marketplace** and search for **Weerplaza Weather** (or use the button above).
+2. Open it and select **Install**. The setup starts right away, no restart needed.
+
+> **Not in the Marketplace catalog yet?** Weerplaza Weather is not in the HACS default list yet, so it does not show up in the Marketplace search. Until it is, select **Add from link** in the upper-right corner of the Marketplace, enter `https://github.com/DonTranQuiL/HA-Weerplaza`, select **Add**, then open Weerplaza Weather and select **Install**.
+
+### Method 2: HACS (Home Assistant before 2026.11)
 1. Open **HACS** -> **Integrations**.
 2. Click the 3-dots menu (top right) -> **Custom Repositories**.
-3. Paste URL: `https://github.com/Malosaaa/ha-weerplaza` | Category: **Integration**.
+3. Paste URL: `https://github.com/DonTranQuiL/HA-Weerplaza` | Category: **Integration**.
 4. Click **Add**, then find "Weerplaza Weather" and click **Download**.
 5. **Restart Home Assistant.**
 
-### Method 2: Manual
+### Method 3: Manual
 1. Download the `weerplaza` folder from this repo.
 2. Copy it into your Home Assistant `custom_components/` directory.
 3. **Restart Home Assistant.**
