@@ -26,6 +26,9 @@
   <a href="https://github.com/DonTranQuiL/HA-Weerplaza/actions">
     <img src="https://img.shields.io/github/actions/workflow/status/DonTranQuiL/HA-Weerplaza/hacs.yaml?style=for-the-badge&label=HACS%20VALIDATION&color=5dbb0f" alt="HACS Validation">
   </a>
+  <a href="https://github.com/DonTranQuiL/HA-Weerplaza/actions/workflows/codeql.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/DonTranQuiL/HA-Weerplaza/codeql.yml?style=for-the-badge&label=CodeQL" alt="CodeQL">
+  </a>
 
   <a href="https://github.com/pre-commit/pre-commit">
     <img src="https://img.shields.io/badge/pre--commit-enabled-5dbb0f?style=for-the-badge" alt="pre-commit">
@@ -216,6 +219,12 @@ cards:
 <img width="434" height="675" alt="newcardweather" src="https://github.com/user-attachments/assets/09d929df-fcfa-4fb4-888d-24beb9505eaf" />
 
 
+
+## 🔒 Security & Privacy
+
+- **Automated security scanning:** Continuously scanned on every commit, pull request, and weekly schedule with [GitHub CodeQL](https://github.com/DonTranQuiL/HA-Weerplaza/actions/workflows/codeql.yml) and **Dependabot** vulnerability alerts.
+- **No telemetry or tracking:** This integration does not collect analytics or phone home — it only communicates with its configured data source and your local Home Assistant instance.
+- **Responsible disclosure:** Private vulnerability reporting is enabled. See [SECURITY.md](https://github.com/DonTranQuiL/HA-Weerplaza/security/policy) to report a security issue privately.
 
 ## 📄 License
 
